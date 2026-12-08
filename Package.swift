@@ -8,7 +8,7 @@ let package = Package(
     .library(name: "MolocoAdapter", targets: ["MolocoAdapter"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/moloco/moloco-sdk-ios-spm", exact: "4.13.0"),
+    .package(url: "https://github.com/moloco/moloco-sdk-ios-spm", exact: "4.13.1"),
     .package(url: "https://github.com/ironsource-mobile/LevelPlay-Swift-Package", "9.0.0"..<"10.0.0"),
   ],
   targets: [
@@ -22,8 +22,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "MolocoAdapterSDK",
-      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/moloco-adapter/5.22.0/ISMolocoAdapter5.22.0.zip",
-      checksum: "791a721e96cc8c645bfab337bb5f6e9f732615deaa6056e1dfd1e638cbe03c09"
+      url: "https://raw.githubusercontent.com/ironsource-mobile/iOS-adapters/master/moloco-adapter/5.23.0/ISMolocoAdapter5.23.0.zip",
+      checksum: "6463eb10fa502916b77d9bd290282ffbe3afdbede35cdaa92ff2ab1d3942151a"
     )
   ]
 )
